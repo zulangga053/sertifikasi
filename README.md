@@ -101,12 +101,14 @@ learning path sertifikasi Yugabyte University.
 .
 ├── README.md              # index dan ringkasan
 ├── images/                # tangkapan halaman credential (hiasan visual)
-├── certificates/          # PDF certificate dari Accredible
-└── credentials/           # W3C Verifiable Credential (JSON)
+└── credentials/           # badan badge + W3C Verifiable Credential (JSON)
 ```
 
 ## Catatan
 
 - `images/` berisi tangkapan layar halaman credential. Fungsi utamanya visual, bukan bukti.
 - Bukti utama adalah halaman wallet Accredible di atas dan file JSON W3C VC.
+- Yugabyte University tidak menerbitkan sertifikat dalam format PDF melalui Accredible;
+  keluarannya adalah digital badge (PNG) dan W3C Verifiable Credential (JSON). Keduanya
+  yang disimpan di `credentials/`.
 - Masa berlaku credential: 2 tahun sejak tanggal terbit.
