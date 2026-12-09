@@ -1,18 +1,23 @@
+<div align="center">
+
+<img src="anywhere-administrator-day-0-exam-badge.png" width="160" alt="Anywhere Administrator: Day 0 Exam">
+
 # Anywhere Administrator: Day 0 Exam
 
-<img src="anywhere-administrator-day-0-exam-badge.png" width="160" alt="Anywhere Administrator: Day 0 Exam badge">
+<a href="https://www.credential.net/270518be-2af0-4723-a5f7-b0826eb90d72"><img src="https://img.shields.io/badge/Verifikasi-Accredible-1f6feb?style=for-the-badge" alt="Verifikasi"></a>
+<img src="https://img.shields.io/badge/Berlaku%20s.d.-04%20Des%202028-2ea043?style=for-the-badge" alt="Berlaku">
 
-[![Verifikasi](https://img.shields.io/badge/Verifikasi-Accredible-1f6feb)](https://www.credential.net/270518be-2af0-4723-a5f7-b0826eb90d72)
+</div>
+
+---
 
 | | |
 |---|---|
-| **Penerbit** | Yugabyte University (Accredible) |
+| **Penerbit** | Yugabyte University · Accredible |
 | **Penerima** | Zul Ikhwanul Anggara |
-| **Tanggal selesai** | 2026-12-05 |
-| **Berlaku** | 2026-12-05 s.d. 2028-12-04 |
-| **Verifikasi publik** | https://www.credential.net/270518be-2af0-4723-a5f7-b0826eb90d72 |
-| **Badge** | [anywhere-administrator-day-0-exam-badge.png](anywhere-administrator-day-0-exam-badge.png) |
-| **Credential (JSON)** | [anywhere-administrator-day-0-exam.json](anywhere-administrator-day-0-exam.json) |
+| **Tanggal selesai** | 05 Des 2026 |
+| **Berlaku** | 05 Des 2026 — 04 Des 2028 |
+| **Verifikasi publik** | [https://www.credential.net/270518be-2af0-4723-a5f7-b0826eb90d72](https://www.credential.net/270518be-2af0-4723-a5f7-b0826eb90d72) |
 
 ## Deskripsi
 
@@ -20,18 +25,23 @@ The recipient successfully passed the exam, YugabyteDB Anywhere Operations: Day 
 
 ## Bukti Kriptografis
 
-Credential ini adalah [W3C Verifiable Credential](https://www.w3.org/TR/vc-data-model-2.0/):
+Credential ini adalah [W3C Verifiable Credential](https://www.w3.org/TR/vc-data-model-2.0/).
+Tanda tangan pada file JSON dapat diverifikasi tanpa memercayai tampilan gambar.
 
 | Field | Nilai |
 |---|---|
 | Issuer DID | `did:web:api.accredible.com:v1:verifiable_credential:organizations:71169` |
-| Proof type | `DataIntegrityProof` / `eddsa-rdfc-2022` |
+| Proof type | `DataIntegrityProof` |
+| Cryptosuite | `eddsa-rdfc-2022` |
 | Verification method | `did:web:api.accredible.com:v1:verifiable_credential:organizations:71169#6ec9e140-dcea-11f0-93f8-ff31f9c2eb6e` |
 | Proof purpose | `assertionMethod` |
-| Dibuat | 2026-12-09T20:53:14Z |
+| Ditandatangani | 2026-12-09T20:53:14Z |
 
-File JSON di repo memuat tanda tangan lengkap. Verifikasi langsung lewat tautan Accredible di atas.
+## Berkas
 
----
+- Badge — [`anywhere-administrator-day-0-exam-badge.png`](anywhere-administrator-day-0-exam-badge.png)
+- Credential — [`anywhere-administrator-day-0-exam.json`](anywhere-administrator-day-0-exam.json)
 
-[&larr; Kembali ke index](../README.md)
+<div align="center">
+<sub><a href="../README.md">&larr; Kembali ke index</a></sub>
+</div>
