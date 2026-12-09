@@ -2,16 +2,16 @@
 
 <img src="credentials/practitioner-basics-of-distributed-sql-exam-badge.png" width="120" alt="YugabyteDB Practitioner badge">
 
-# Sertifikasi YugabyteDB
+<h1>Sertifikasi YugabyteDB</h1>
 
-**33 digital credential · 7 exam credential · 4 track**
-Yugabyte University · Accredible
+<p><b>33 digital credential &middot; 7 exam credential &middot; 4 track</b><br>
+Yugabyte University &middot; Accredible</p>
 
-<a href="https://credential.net/profile/zulikhwanulanggara621702/wallet"><img src="https://img.shields.io/badge/Verifikasi-Wallet%20Accredible-1f6feb?style=for-the-badge" alt="Verifikasi"></a>
+<p><a href="https://credential.net/profile/zulikhwanulanggara621702/wallet"><img src="https://img.shields.io/badge/Verifikasi-Wallet%20Accredible-1f6feb?style=for-the-badge" alt="Verifikasi"></a>
 <img src="https://img.shields.io/badge/Exam%20Credential-7-blueviolet?style=for-the-badge" alt="Exam">
-<img src="https://img.shields.io/badge/Masa%20Berlaku-2026%E2%80%932028-2ea043?style=for-the-badge" alt="Berlaku">
+<img src="https://img.shields.io/badge/Masa%20Berlaku-2026%E2%80%932028-2ea043?style=for-the-badge" alt="Berlaku"></p>
 
-Disusun untuk mata kuliah **Sistem Terdistribusi dan Terdesentralisasi**
+<p>Disusun untuk mata kuliah <b>Sistem Terdistribusi dan Terdesentralisasi</b></p>
 
 </div>
 

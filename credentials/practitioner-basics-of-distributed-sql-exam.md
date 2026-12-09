@@ -2,7 +2,7 @@
 
 <img src="practitioner-basics-of-distributed-sql-exam-badge.png" width="160" alt="Practitioner: Basics of Distributed SQL Exam">
 
-# Practitioner: Basics of Distributed SQL Exam
+<h1>Practitioner: Basics of Distributed SQL Exam</h1>
 
 <a href="https://www.credential.net/d0cc56d4-a9b4-47bd-99fd-ce368be84720"><img src="https://img.shields.io/badge/Verifikasi-Accredible-1f6feb?style=for-the-badge" alt="Verifikasi"></a>
 <img src="https://img.shields.io/badge/Berlaku%20s.d.-02%20Des%202028-2ea043?style=for-the-badge" alt="Berlaku">

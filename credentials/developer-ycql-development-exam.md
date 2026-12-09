@@ -2,7 +2,7 @@
 
 <img src="developer-ycql-development-exam-badge.png" width="160" alt="Developer: YCQL Development Exam">
 
-# Developer: YCQL Development Exam
+<h1>Developer: YCQL Development Exam</h1>
 
 <a href="https://www.credential.net/c6a895cf-a12f-48c0-b532-a0736232be77"><img src="https://img.shields.io/badge/Verifikasi-Accredible-1f6feb?style=for-the-badge" alt="Verifikasi"></a>
 <img src="https://img.shields.io/badge/Berlaku%20s.d.-08%20Des%202028-2ea043?style=for-the-badge" alt="Berlaku">
